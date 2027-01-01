@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookBuddy AI | Discover Your Next Favourite Book</title>
+
+    <meta name="description" content="Discover books, explore genres and find personalised reading recommendations with BookBuddy AI.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a href="#home" class="logo">📚 BookBuddy AI</a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#explore">Explore Books</a>
+        <a href="#recommendations">Recommendations</a>
+        <a href="#favorites">My Favorites</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <span class="eyebrow">
+            YOUR PERSONAL BOOK DISCOVERY COMPANION
+        </span>
+
+        <!-- TEMPORARY HEADING FOR TESTING -->
+
+        <h1>
+    Find Your Next<br>
+    <span>Favourite Book.</span>
+</h1>
+
+        <p>
+            Discover stories, explore new ideas and find books
+            that match your interests and imagination.
+        </p>
+
+        <form id="searchForm" class="search-container">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search books, authors or topics..."
+                required
+            >
+
+            <button type="submit">
+                Search Books
+            </button>
+
+        </form>
+
+        <div class="hero-note">
+            Powered by the Open Library database
+        </div>
+
+    </section>
+
+
+    <!-- PERSONALIZED RECOMMENDATIONS -->
+
+    <section class="recommend-section" id="recommendations">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">
+                PERSONALISED DISCOVERY
+            </span>
+
+            <h2>Find Books You'll Love</h2>
+
+            <p>Tell us what you enjoy reading.</p>
+
+        </div>
+
+        <div class="preference-box">
+
+            <label for="genreSelect">
+                Choose your favourite genre
+            </label>
+
+            <select id="genreSelect">
+
+                <option value="fiction">Fiction</option>
+                <option value="romance">Romance</option>
+                <option value="fantasy">Fantasy</option>
+                <option value="mystery">Mystery</option>
+                <option value="science fiction">Science Fiction</option>
+                <option value="self help">Self Help</option>
+                <option value="business">Business</option>
+                <option value="psychology">Psychology</option>
+                <option value="history">History</option>
+                <option value="biography">Biography</option>
+                <option value="thriller">Thriller</option>
+                <option value="poetry">Poetry</option>
+
+            </select>
+
+
+            <label for="interestInput">
+                What topics interest you?
+            </label>
+
+            <input
+                type="text"
+                id="interestInput"
+                placeholder="e.g. personal growth, leadership, adventure..."
+            >
+
+            <button id="recommendButton" type="button">
+                ✨ Get My Recommendations
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPLORE BOOKS -->
+
+    <section class="books-section" id="explore">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">
+                EXPLORE THE LIBRARY
+            </span>
+
+            <h2 id="resultsHeading">
+                Popular Books
+            </h2>
+
+            <p>Explore books from around the world.</p>
+
+        </div>
+
+        <div id="statusMessage" class="status-message">
+            Discovering books for you...
+        </div>
+
+        <div class="book-grid" id="bookGrid"></div>
+
+    </section>
+
+
+    <!-- FAVOURITES -->
+
+    <section class="books-section favorites-section" id="favorites">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">
+                YOUR PERSONAL COLLECTION
+            </span>
+
+            <h2>My Favourite Books ❤️</h2>
+
+            <p>Keep track of books you want to read.</p>
+
+        </div>
+
+        <div class="book-grid" id="favoriteGrid"></div>
+
+        <p id="favoriteEmpty" class="empty-message">
+            You haven't saved any favourites yet.
+            Click the heart on a book to save it here.
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- BOOK DETAILS MODAL -->
+
+<div class="modal" id="bookModal" aria-hidden="true">
+
+    <div class="modal-content">
+
+        <button
+            class="modal-close"
+            id="closeModal"
+            aria-label="Close book details"
+        >
+            &times;
+        </button>
+
+        <div id="modalDetails">
+            Loading book details...
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="logo">
+        📚 BookBuddy AI
+    </div>
+
+    <p>Discover. Read. Grow.</p>
+
+    <small>
+        Book information provided by Open Library.
+    </small>
+
+    <small>
+        © 2027 BookBuddy AI
+    </small>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
